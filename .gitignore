@@ -1,0 +1,16 @@
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files (THESE ARE SENSITIVE)
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+
+# Terraform plan files
+*.tfplan
+
+# Ignore variable files (they often contain secrets)
+*.tfvars
+*.tfvars.json
